@@ -1,6 +1,6 @@
 # 🦸 Watchtower Integration Hub
 
-[![Watchtower Deployment](https://github.com/YOUR_USERNAME/watchtower-integration-hub/actions/workflows/deploy.yml/badge.svg)](https://github.com/YOUR_USERNAME/watchtower-integration-hub/actions/workflows/deploy.yml)
+[![Watchtower Deployment](https://github.com/YOUR_USERNAME/watchtower-integration-hub/actions/workflows/deploy.yml/badge.svg)](https://github.com/adi-ch2019/watchtower-integration-hub/actions/workflows/deploy.yml)
 
 ## 🎯 DC Comics Theme
 
